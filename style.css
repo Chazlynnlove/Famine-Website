@@ -1,6 +1,4 @@
-* {
-  font-family: "Rubik Dirt", system-ui;
-}
+@import url('https://googleapis.com');
 
 body {
     width: 100%; 
@@ -11,6 +9,13 @@ body {
     justify-content: center;
     margin: 0 auto;
     background-color: #F4CE71;
+}
+
+h1, h2, h3 {
+  font-family: 'Rubik Dirt', system-ui;
+  font-weight: 400; /* Rubik Dirt looks sharpest at normal weight */
+  letter-spacing: 1px;
+  color: #C83F49;
 }
 
 .header {
