@@ -1,0 +1,61 @@
+.rubik-dirt-regular {
+  font-family: "Rubik Dirt", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+    width: 100%; 
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    background-color: #C83F49;
+}
+
+.header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.images {
+    width: min(100%, 60rem);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0 auto;
+}
+
+.container {
+    display: flex;
+    flex: 1 2 12rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 16rem;
+    margin: 0 auto;
+}
+
+.container img {
+    display: block;
+    width: 100%;
+    height: 2rem;
+    object-fit: contain; 
+    margin: 0 auto;
+}
+
+.navbar {
+    display: flex;
+    background-color: #C83F49;
+}
+
+.navbar a {
+    color: lightblue;
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: cente
